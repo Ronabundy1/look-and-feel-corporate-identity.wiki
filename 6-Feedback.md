@@ -1,0 +1,1 @@
+De feedback Die ik eerder had gekregen was om meer Content op de website te plaatsen en mogelijk linkjes naar video's te plaatsen dat ga ik in de volgende sprint (5) Behandelen 
