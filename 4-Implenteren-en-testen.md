@@ -17,6 +17,4 @@ Ik heb een media query toegevoegd aan de CSS om ervoor te zorgen dat de homepage
 
 
 
-### Interactiviteit
-
 
